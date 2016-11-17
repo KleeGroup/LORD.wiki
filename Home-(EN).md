@@ -1,6 +1,6 @@
 Welcome on "l'outil de reprise de données" (aka. Data Migration Tool) !
 
-Cliquez ici pour [[l'accueil en français]].
+Cliquez ici pour [[l'accueil en français | Accueil-(FR)]].
 
 Documentation :
 
