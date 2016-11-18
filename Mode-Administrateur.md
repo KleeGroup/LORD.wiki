@@ -7,7 +7,7 @@ Avant tout, vous pouvez définir les options des fichiers de données :
 
 ![Options des fichiers](https://github.com/KleeGroup/LORD/blob/master/doc/images/LORD-Admin-Options.png)
 
-Sur la gauche, l'interface principale permet de lister les fichiers de données et de les classer en catégories. Les catégories définissent des ensembles logiques de fichiers. Ceci est indépendant de la notion de groupe, qui permet de définir un ordre de traitement (voir ci-après), mais peut se recouper avec des catégories classiques comme "Référentiel" ou "Données utilisateur" qui peuvent être indépendantes des données "Métier".
+Sur la gauche, l'interface principale permet de lister les fichiers de données et de les classer en catégories. Les catégories définissent des ensembles logiques de fichiers. Ceci est indépendant de la notion de groupe, qui permet de définir un ordre de traitement (par couche, voir ci-après), mais peut se recouper avec des catégories classiques comme "Référentiel" ou "Données utilisateur" qui peuvent être indépendantes des données "Métier".
 
 Il est aussi possible de dupliquer la définition d'un fichier existant ce qui est utile pour contrôler des données similaires (ou rendues similaires par la procédure d'extraction) issues de plusieurs applications ou instances d'une application. Cela facilite aussi le découpage de très gros fichiers en fichiers plus petits.
 
