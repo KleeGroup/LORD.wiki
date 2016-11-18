@@ -9,3 +9,5 @@ Documentation :
 2. [[Mode Administrateur]] : définissez les règles.
 
 3. [[Mode Client]] : appliquez les règles sur les fichiers de données.
+
+LORD est un outil qui évolue en fonction des besoins de nos projets, cependant les [[Bonnes idées]] sont connues.
