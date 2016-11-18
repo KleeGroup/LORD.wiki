@@ -28,4 +28,23 @@ En-dessous, vient la définition des champs du fichier (même ordre que les colo
 * Valeurs permises : liste des valeurs autorisées (séparateur point-virgule). Préférez un fichier de données additionnel et une contrainte référentielle si la liste est longue.
 * Champ de contrôle : colonne référencée (contrainte d'intégrité référentielle), celle-ci doit être déclarée comme référence.
 
-Des contraintes plus évoluées peuvent être déclarées au niveau su fichier par clic sur le boutons "..." en bas à gauche de la fenêtre.
+Des contraintes plus évoluées peuvent être déclarées au niveau su fichier par clic sur le boutons "..." en bas à gauche de la fenêtre. Ces contraintes avancées sont : 
+* Unicité multi-colonne : contrainte de tuple unique, la valeur nulle est une valeur comme les autres.
+
+> {A,B}, {A, null} : valide, couples distincts.
+
+> {A,B}, {A,C} : valide.
+
+> {A,B}, {B,A} : valide (l'ordre compte).
+
+* Unicité multi-colonne (null = any) : contrainte de tuple unique, la valeur nulle ayant valeur de joker.
+
+> {A,null}, {A, B} : **invalide**, la valeur nulle compte comme un joker, interdisant tout valeur dans la colonne.
+
+> {A,B}, {A,C} : valide.
+
+> {A,B}, {B,A} : valide (l'ordre compte).
+
+* Not null multi-colonne : contrôle qu'au moins une des colonne n'est pas vide.
+
+* TailleInf : vérifie que la concaténation des colonnes est inférieure à la longueur donnée.
