@@ -15,8 +15,10 @@ Il est aussi possible de dupliquer la définition d'un fichier existant ce qui e
 
 Puis, pour chaque fichier, il est possible de définir son nom, son extension et d'autres paramètres comme : 
 * Le numéro du groupe du fichier, c'est à dire son ordre d'évaluation. Par défaut cette valeur est à 1. Les fichiers seront traités par ordre croissant de leur groupe, et le groupe suivant n'est évalué que si le groupe précédent n'a pas généré d'erreur.
-* Le nombre de lignes d'entête qui sont à ignorer. Les lignes vides en fin de fichier sont ignorées automatiquement.
 * Le seuil d'erreur (nombre) au-delà duquel la vérification sera abandonnée pour ce fichier. Ceci est pratique lorsqu'on souhaite avoir une première idée des erreurs remontées sans en avoir la totalité sur des fichiers de données volumineux. Il est ensuite possible d'ajuster les règles ou de faire une modification en masse sur le fichier (pré-export, export, post-export) pour réduire le nombre d'erreur à un seuil acceptable.
+* Le nombre de lignes d'entête qui sont à ignorer. Les lignes vides en fin de fichier sont ignorées automatiquement.
+* S'il faut contrôler les libellés d'entête du CSV par rapport à ceux définis dans la configuration.
+* Si ce contrôle doit être sensible à la casse.
 
 En-dessous, vient la définition des champs du fichier (même ordre que les colonnes). Il est possible de leur affecter directement des contraintes basiques :
 * Obligatoire, Facultatif ou Interdit (colonne vide attendue).
